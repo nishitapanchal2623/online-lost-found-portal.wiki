@@ -16,12 +16,10 @@ https://github.com/nishitapanchal2623/online-lost-found-portal.wiki.git
 6) Designing and Implementation  Progress –I Project Monitoring-I 15/09/2025 to 20/09/2025 
  
 7) Implementation Progress-II Project Interaction-Demo with Guide 22/09/2025 to 27/09/2025
-29/09/2025 to 4/10/2025 
+
+8) Implementation Progress-III Project Monitoring-II- 6/10/2025 to 18/10/2025 
  
-8) Implementation Progress-III Project Monitoring-II- 13/10/2025 
-6/10/2025 to 18 /10/2025 
- 
-9) Testing 27/10/2025 to 1 /11/2025 
+9) Testing 27/10/2025 to 1/11/2025 
 
 10) Results and Discussion Project Monitoring-III- 8/11/2025 3/11/2025 to 8/11/2025 
 
