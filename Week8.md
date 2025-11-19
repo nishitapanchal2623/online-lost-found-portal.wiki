@@ -1,0 +1,3 @@
+Week 8 – Implementation Progress III & Project Monitoring II
+
+During this week, we focused on advancing the core functionalities of the project. The matching algorithm, which compares details of lost and found items, was completed and integrated into the system. Notification features were added to alert users when a potential match is detected. We also refined the dashboard layout to make the interface more intuitive and user-friendly. A monitoring session with our guide was conducted, where we received valuable feedback and applied the necessary improvements. The updated modules and enhancements were uploaded to GitHub.
