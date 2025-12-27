@@ -1,5 +1,9 @@
-Week 1 – Project Initialization
+Week 1: Project Topic Finalization & Planning
 
-In the first week, the team finalized the project topic “Online Lost and Found Portal”. A brainstorming session was conducted to evaluate different project ideas, and this topic was chosen because of its social relevance and practical implementation value. The scope of the project was clearly defined, focusing on building a centralized online platform that allows users to report, search, and recover lost items. Roles and responsibilities were divided among team members to ensure smooth collaboration. Each member committed to specific areas such as frontend development, backend logic, database design, and documentation. The team also conducted a literature survey of similar portals to identify gaps and opportunities for improvement.
+In the first week, the team finalized the project topic titled “Online Lost and Found Portal.” A brainstorming session was conducted to discuss multiple project ideas, and this topic was selected due to its practical usefulness and social relevance within institutions. The scope of the project was clearly defined, focusing on developing a centralized online platform where users can report lost items, register found belongings, and search records easily. Team members discussed the overall objectives, feasibility, and expected outcomes of the project. Roles and responsibilities were distributed among team members to ensure smooth coordination throughout the development process. A preliminary study of similar systems was also carried out to understand existing approaches.
 
--Selected project topic: Online Lost and Found Portal -Defined project scope and objectives -Conducted literature survey on existing lost & found systems -Assigned team roles and responsibilities
+Activities Completed:
+Selected project topic: Online Lost and Found Portal
+Defined project scope and objectives
+Conducted initial brainstorming and planning
+Assigned roles and responsibilities to team members
