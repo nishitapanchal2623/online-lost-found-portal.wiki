@@ -1,2 +1,0 @@
-Results, Discussion & Monitoring II
-We prepared the results and analysis for the system during this week. The performance of the search and matching features was evaluated, and the accuracy of matching items was discussed. A final monitoring session with our guide was held, during which we showcased the completed functionalities. Feedback received was incorporated to improve clarity and user experience. The Results and Discussion section was documented and uploaded to GitHub along with the finalized feature implementations.
